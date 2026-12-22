@@ -276,3 +276,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     }
   });
 });
+
+/* Christmas and New Year layer (20 Dec to 1 Jan, then it switches itself off).
+   Settings for every site live in the festive-layer repo, src/sites.js. To remove it, delete this block. */
+(function () {
+  var s = document.createElement('script');
+  s.src = 'https://festive-layer.vercel.app/festive.js';
+  s.async = true;
+  document.head.appendChild(s);
+})();
